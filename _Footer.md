@@ -1,0 +1,1 @@
+[CLI → API](https://github.com/alipyth/CLI_to_API) · MIT License · [Report an issue](https://github.com/alipyth/CLI_to_API/issues) · [English README](https://github.com/alipyth/CLI_to_API/blob/main/README.md) · [README فارسی](https://github.com/alipyth/CLI_to_API/blob/main/README.fa.md)
